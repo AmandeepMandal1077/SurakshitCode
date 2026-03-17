@@ -1,0 +1,33 @@
+# Environments
+venv/
+.venv/
+env/
+.env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Pytest / Coverage
+.pytest_cache/
+.coverage
+coverage.xml
+
+# IDEs
+.vscode/
+.idea/
+
+# Temp generate-and-scan code
+generated_code/
+
+# Optionally ignore mongo data if you ever store it here
+data/db/
+
+# Project Generated Files (Can be regenerated)
+models/*.joblib
+reports/*.png
+
+# Keep directory structures
+!models/.gitkeep
+!reports/.gitkeep
